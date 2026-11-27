@@ -1,0 +1,14 @@
+
+Function,Category,Subcategory ID,Assessment Focus,Current Status,Assessment Notes,Evidence Reference,Evidence Status
+Govern,Roles Responsibilities and Authorities,GV.RR-02,"Establish and communicate cybersecurity roles and responsibilities","Partially Achieved (Simulated)","Cybersecurity responsibilities require clearer definition and communication",N/A,Not Verified
+Govern,Policy,GV.PO-01,"Establish and communicate cybersecurity risk management policies and procedures","Partially Achieved (Simulated)","Formal policy governance and communication require improvement",N/A,Not Verified
+Identify,Asset Management,ID.AM-01,"Maintain inventories of organisation-managed hardware","Partially Achieved (Simulated)","Hardware inventory management requires improvement",N/A,Not Verified
+Identify,Asset Management,ID.AM-02,"Maintain inventories of software services and systems","Partially Achieved (Simulated)","Software and cloud service inventory coverage requires improvement",N/A,Not Verified
+Protect,Identity Management Authentication and Access Control,PR.AA-01,"Manage identities and credentials for authorised users services and hardware","Partially Achieved (Simulated)","Identity lifecycle and credential management require improvement",N/A,Not Verified
+Protect,Identity Management Authentication and Access Control,PR.AA-05,"Manage and review access permissions using least privilege and separation of duties","Partially Achieved (Simulated)","Access reviews and privilege management require improvement",N/A,Not Verified
+Detect,Continuous Monitoring,DE.CM-01,"Monitor networks and network services for potentially adverse events","Partially Achieved (Simulated)","Network monitoring coverage requires improvement",N/A,Not Verified
+Detect,Continuous Monitoring,DE.CM-09,"Monitor computing hardware software runtime environments and data for adverse events","Partially Achieved (Simulated)","Endpoint and cloud workload monitoring require improvement",N/A,Not Verified
+Respond,Incident Management,RS.MA-01,"Execute the incident response plan in coordination with relevant third parties","Partially Achieved (Simulated)","Incident response coordination requires improvement",N/A,Not Verified
+Respond,Incident Management,RS.MA-02,"Triage and validate incident reports","Partially Achieved (Simulated)","Incident triage and validation procedures require improvement",N/A,Not Verified
+Recover,Incident Recovery Plan Execution,RC.RP-01,"Execute the recovery portion of the incident response plan when initiated","Partially Achieved (Simulated)","Recovery procedures require further development and testing",N/A,Not Verified
+Recover,Incident Recovery Plan Execution,RC.RP-03,"Verify the integrity of backups and restoration assets before restoration","Partially Achieved (Simulated)","Backup integrity verification requires improvement",N/A,Not Verified
