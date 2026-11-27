@@ -2,16 +2,16 @@
 Reference ID,Document or Evidence,Related NIST CSF Function,Related Area,Description,Availability Status
 DOC-001,Organisational Context and Assessment Scope,Govern,Organisational Context,Defines the organisation and assessment boundaries,Available
 DOC-002,NIST CSF 2.0 Assessment Methodology,Govern,Assessment Methodology,Defines assessment criteria and evaluation approach,Available
-DOC-003,Current Cybersecurity Profile,Govern,Current Profile,Summarises preliminary current cybersecurity posture,Available
-DOC-004,Target Cybersecurity Profile,Govern,Target Profile,Defines desired cybersecurity outcomes,Available
-DOC-005,Current vs Target Gap Assessment,Govern,Gap Assessment,Identifies differences between current and target outcomes,Available
-DOC-006,CSF Subcategory Assessment Register,Identify,Subcategory Assessment,Records representative CSF Subcategory assessment results,Available
-DOC-007,Cybersecurity Risk Register,Identify,Cybersecurity Risk Management,Records simulated cybersecurity risks and owners,Available
-DOC-008,Risk Prioritisation Matrix,Identify,Risk Prioritisation,Defines likelihood impact and risk classification criteria,Available
-DOC-009,Cybersecurity Improvement Plan,Protect,Improvement Actions,Records proposed cybersecurity improvement activities,Available
-DOC-010,Implementation Roadmap,Govern,Implementation Planning,Defines proposed implementation phases and timelines,Available
-DOC-011,Executive Assessment Report,Govern,Executive Reporting,Summarises assessment results and recommendations,Available
-DOC-012,Evidence and Documentation Index,Govern,Evidence Management,Provides an index of assessment documents and references,Available
+DOC-003,Current Cybersecurity Profile,Multiple (GV ID PR DE RS RC),Current Profile,Summarises the current cybersecurity posture across all six CSF Functions,Available
+DOC-004,Target Cybersecurity Profile,Multiple (GV ID PR DE RS RC),Target Profile,Defines desired cybersecurity outcomes across all six CSF Functions,Available
+DOC-005,Current vs Target Gap Assessment,Multiple (GV ID PR DE RS RC),Gap Assessment,Identifies differences between current and target outcomes across all six CSF Functions,Available
+DOC-006,CSF Subcategory Assessment Register,Multiple (GV ID PR DE RS RC),Subcategory Assessment,Records representative CSF Subcategory assessment results across all six CSF Functions,Available
+DOC-007,Cybersecurity Risk Register,Multiple (GV ID PR DE RS RC),Cybersecurity Risk Management,Records simulated cybersecurity risks affecting different areas of the organisation,Available
+DOC-008,Risk Prioritisation Matrix,Multiple (GV ID PR DE RS RC),Risk Prioritisation,Defines likelihood impact and risk classification criteria for identified risks,Available
+DOC-009,Cybersecurity Improvement Plan,Multiple (PR DE RS RC),Improvement Actions,Records proposed cybersecurity improvement activities across relevant CSF Functions,Available
+DOC-010,Implementation Roadmap,Multiple (GV ID PR DE RS RC),Implementation Planning,Defines proposed improvement phases and timelines across the assessment scope,Available
+DOC-011,Executive Assessment Report,Multiple (GV ID PR DE RS RC),Executive Reporting,Summarises assessment results risks and recommendations across the assessment scope,Available
+DOC-012,Evidence and Documentation Index,Multiple (GV ID PR DE RS RC),Evidence Management,Provides an index of assessment documents and supporting evidence requirements,Available
 EV-001,Customer Access Control Evidence,Protect,Access Management,Supporting evidence required to verify customer data access controls,Not Available
 EV-002,AWS Configuration Review Evidence,Protect,Cloud Security,Supporting evidence required to verify cloud security configurations,Not Available
 EV-003,User Access Review Records,Protect,Identity Management,Supporting evidence required to verify periodic access reviews,Not Available
