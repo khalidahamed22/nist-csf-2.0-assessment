@@ -1,0 +1,8 @@
+
+Risk ID,Asset,Threat,Vulnerability,Risk Description,Likelihood,Impact,Risk Score,Risk Owner
+RISK-001,Customer Database,Data breach,Insufficient access controls,"Unauthorised access could expose sensitive customer and financial information",4,5,20,IT Security Manager
+RISK-002,AWS Cloud Infrastructure,Cloud security compromise,Weak cloud configuration management,"Misconfigured cloud resources could expose systems or sensitive information",4,5,20,Cloud Infrastructure Manager
+RISK-003,Employee Accounts,Credential compromise,Weak authentication and access reviews,"Compromised employee credentials could allow unauthorised access to business systems",4,4,16,IT Manager
+RISK-004,Network Infrastructure,Cyberattack or intrusion,Insufficient network monitoring,"Limited network visibility could delay detection of malicious activity",3,4,12,Network Administrator
+RISK-005,SaaS Application,Ransomware or malware attack,Insufficient incident response preparedness,"A security incident could disrupt application availability and business operations",3,5,15,IT Security Manager
+RISK-006,Backup Systems,Data loss or failed recovery,Insufficient backup restoration testing,"Unverified backups could prevent timely restoration after a major incident",3,5,15,IT Operations Manager
