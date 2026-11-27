@@ -1,36 +1,64 @@
-# NIST CSF 2.0 Assessment – Documentation Index
 
-This index provides an overview of the documents included in the CloudLedger Technologies (Pvt) Ltd NIST CSF 2.0 cybersecurity assessment portfolio.
+# Documentation Index
 
-| No. | Section | Main Deliverable | Status |
+## NIST CSF 2.0 Cybersecurity Assessment
+
+**Organisation:** CloudLedger Technologies (Pvt) Ltd  
+**Framework:** NIST Cybersecurity Framework (CSF) 2.0  
+**Project Type:** Simulated Cybersecurity Assessment  
+**Project Status:** Documentation Completed
+
+---
+
+## Assessment Documentation
+
+| No. | Document | File Path | Status |
 |---|---|---|---|
-| 1 | Organisational Context | Organisational Context and Assessment Scope | Planned |
-| 2 | Assessment Methodology | NIST CSF 2.0 Assessment Methodology | Planned |
-| 3 | Current Profile | Current Cybersecurity Profile | Planned |
-| 4 | Target Profile | Target Cybersecurity Profile | Planned |
-| 5 | Gap Assessment | Current vs Target Gap Assessment | Planned |
-| 6 | Subcategory Assessment | CSF Subcategory Assessment Register | Planned |
-| 7 | Cybersecurity Risk Register | Cybersecurity Risk Register | Planned |
-| 8 | Risk Prioritisation | Risk Prioritisation Matrix | Planned |
-| 9 | Improvement Plan | Cybersecurity Improvement Plan | Planned |
-| 10 | Implementation Roadmap | Implementation Roadmap | Planned |
-| 11 | Executive Report | Executive Assessment Report | Planned |
-| 12 | Evidence Index | Evidence and Documentation Index | Planned |
+| 01 | Organisational Context and Assessment Scope | `01-organisational-context/organisational-context-and-scope.md` | Completed |
+| 02 | NIST CSF 2.0 Assessment Methodology | `02-assessment-methodology/nist-csf-assessment-methodology.md` | Completed |
+| 03 | Current Cybersecurity Profile | `03-current-profile/current-cybersecurity-profile.csv` | Completed |
+| 04 | Target Cybersecurity Profile | `04-target-profile/target-cybersecurity-profile.csv` | Completed |
+| 05 | Current vs Target Gap Assessment | `05-gap-assessment/current-vs-target-gap-assessment.csv` | Completed |
+| 06 | CSF Subcategory Assessment Register | `06-subcategory-assessment/nist-csf-subcategory-assessment-register.csv` | Completed |
+| 07 | Cybersecurity Risk Register | `07-cybersecurity-risk-register/cybersecurity-risk-register.csv` | Completed |
+| 08 | Risk Prioritisation Matrix | `08-risk-prioritisation/risk-prioritisation-matrix.md` | Completed |
+| 09 | Cybersecurity Improvement Plan | `09-improvement-plan/cybersecurity-improvement-plan.csv` | Completed |
+| 10 | Implementation Roadmap | `10-implementation-roadmap/implementation-roadmap.md` | Completed |
+| 11 | Executive Assessment Report | `11-executive-report/executive-assessment-report.md` | Completed |
+| 12 | Evidence and Documentation Index | `12-evidence-index/evidence-and-documentation-index.csv` | Completed |
 
-## Assessment Framework
+---
 
-NIST Cybersecurity Framework (CSF) 2.0.
+## Status Definitions
 
-## Assessment Organisation
+- **Completed:** The portfolio document has been created.
+- **In Progress:** The document is currently being developed.
+- **Planned:** The document has not yet been created.
 
-CloudLedger Technologies (Pvt) Ltd – Fictional SaaS organisation based in Colombo, Sri Lanka.
+---
 
-## Document Status Definitions
+## Assessment Coverage
 
-- **Planned:** Document has not yet been prepared.
-- **In Progress:** Document is being developed.
-- **Completed:** Document has been prepared for the simulated assessment.
+The assessment covers all six NIST CSF 2.0 Functions:
 
-## Disclaimer
+1. Govern (GV)
+2. Identify (ID)
+3. Protect (PR)
+4. Detect (DE)
+5. Respond (RS)
+6. Recover (RC)
 
-All documents and assessment results are developed for educational and portfolio demonstration purposes. They do not represent verified organisational evidence or an actual independent assessment.
+The subcategory assessment register includes 12 representative CSF 2.0 Subcategories. It is a limited-scope portfolio assessment, not a comprehensive assessment of all 106 Subcategories.
+
+---
+
+## Important Notes
+
+- This is a simulated assessment based on the fictional organisation CloudLedger Technologies (Pvt) Ltd.
+- Assessment ratings and risk scores are illustrative and have not been validated against actual organisational evidence.
+- Evidence references identify evidence requirements; they do not indicate that production evidence has been collected.
+- Completion of these documents does not represent NIST certification or independent audit assurance.
+
+---
+
+**Repository:** [NIST CSF 2.0 Assessment](https://github.com/khalidahamed22/nist-csf-2.0-assessment)
