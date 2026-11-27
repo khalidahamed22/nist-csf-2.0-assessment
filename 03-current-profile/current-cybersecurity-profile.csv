@@ -1,8 +1,8 @@
 
-Function,Function ID,Current Cybersecurity Status,Key Observations,Assessment Status
-Govern,GV,Cybersecurity governance practices require improvement,Formal cybersecurity governance and management oversight need strengthening,Partially Achieved
-Identify,ID,Asset and risk identification practices are partially established,Asset identification exists but risk visibility and asset ownership require improvement,Partially Achieved
-Protect,PR,Some protective security measures are established,Access controls and security policies exist but cloud security and data protection require further improvement,Partially Achieved
-Detect,DE,Security monitoring capabilities are limited,Centralised monitoring and threat detection processes require improvement,Partially Achieved
-Respond,RS,Incident response arrangements require improvement,Incident handling responsibilities and response procedures need further development,Partially Achieved
-Recover,RC,Recovery capabilities are partially established,Backup arrangements exist but recovery testing and business continuity processes require improvement,Partially Achieved
+Function,Function ID,Current Cybersecurity Status,Current State Summary,Assessment Basis
+Govern,GV,Partially Achieved (Simulated),"Cybersecurity governance responsibilities and policies are partially established; formal oversight and risk reporting require improvement.","Illustrative scenario assumption; not verified by organisational evidence"
+Identify,ID,Partially Achieved (Simulated),"Key information assets and cybersecurity risks are partially identified; asset ownership and risk review processes require improvement.","Illustrative scenario assumption; not verified by organisational evidence"
+Protect,PR,Partially Achieved (Simulated),"Access management and security safeguards are partially established; stronger access reviews and protection measures are required.","Illustrative scenario assumption; not verified by organisational evidence"
+Detect,DE,Partially Achieved (Simulated),"Security monitoring capabilities are partially established; monitoring coverage and detection processes require improvement.","Illustrative scenario assumption; not verified by organisational evidence"
+Respond,RS,Partially Achieved (Simulated),"Incident response responsibilities are partially defined; response procedures, exercises and communication require improvement.","Illustrative scenario assumption; not verified by organisational evidence"
+Recover,RC,Partially Achieved (Simulated),"Recovery arrangements are partially established; recovery testing and business continuity coordination require improvement.","Illustrative scenario assumption; not verified by organisational evidence"
