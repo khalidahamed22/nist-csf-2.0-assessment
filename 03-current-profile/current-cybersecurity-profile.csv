@@ -1,0 +1,8 @@
+
+Function,Function ID,Current Cybersecurity Status,Key Observations,Assessment Status
+Govern,GV,Cybersecurity governance practices require improvement,Formal cybersecurity governance and management oversight need strengthening,Partially Achieved
+Identify,ID,Asset and risk identification practices are partially established,Asset identification exists but risk visibility and asset ownership require improvement,Partially Achieved
+Protect,PR,Some protective security measures are established,Access controls and security policies exist but cloud security and data protection require further improvement,Partially Achieved
+Detect,DE,Security monitoring capabilities are limited,Centralised monitoring and threat detection processes require improvement,Partially Achieved
+Respond,RS,Incident response arrangements require improvement,Incident handling responsibilities and response procedures need further development,Partially Achieved
+Recover,RC,Recovery capabilities are partially established,Backup arrangements exist but recovery testing and business continuity processes require improvement,Partially Achieved
