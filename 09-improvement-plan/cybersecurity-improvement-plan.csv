@@ -1,0 +1,8 @@
+
+Action ID,Risk Reference,NIST CSF Function,Identified Gap,Recommended Improvement,Responsible Owner,Priority,Target Timeline
+IMP-001,RISK-001,Protect,"Insufficient customer data access controls","Implement role-based access control, periodic access reviews and stronger data protection measures",IT Security Manager,Critical,0-3 Months
+IMP-002,RISK-002,Protect,"Weak cloud configuration management","Establish AWS security configuration standards and perform regular cloud security reviews",Cloud Infrastructure Manager,Critical,0-3 Months
+IMP-003,RISK-003,Protect,"Weak authentication and access reviews","Enforce multi-factor authentication and implement regular user access reviews",IT Manager,High,0-3 Months
+IMP-004,RISK-004,Detect,"Insufficient network monitoring","Improve centralised logging, network monitoring and security alert analysis",Network Administrator,High,3-6 Months
+IMP-005,RISK-005,Respond,"Insufficient incident response preparedness","Develop incident response procedures, escalation processes and conduct response exercises",IT Security Manager,High,3-6 Months
+IMP-006,RISK-006,Recover,"Insufficient backup restoration testing","Establish backup integrity checks and conduct scheduled restoration tests",IT Operations Manager,High,3-6 Months
