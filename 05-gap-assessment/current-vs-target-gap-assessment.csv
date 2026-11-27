@@ -1,0 +1,8 @@
+
+Function,Function ID,Current Status,Target Outcome,Identified Gap,Priority
+Govern,GV,Partially Achieved,"Formal cybersecurity governance","Governance responsibilities, policy oversight and management reviews require improvement",High
+Identify,ID,Partially Achieved,"Structured asset and risk management","Asset ownership, inventory accuracy and risk identification processes require improvement",High
+Protect,PR,Partially Achieved,"Effective cybersecurity protection measures","Access management, data protection and cloud security configurations require improvement",High
+Detect,DE,Partially Achieved,"Effective security monitoring and threat detection","Centralised logging, monitoring coverage and threat detection capabilities require improvement",High
+Respond,RS,Partially Achieved,"Documented and coordinated incident response","Incident response procedures, escalation responsibilities and response exercises require improvement",High
+Recover,RC,Partially Achieved,"Tested recovery and business continuity capabilities","Backup restoration testing and recovery planning require improvement",High
