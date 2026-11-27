@@ -1,0 +1,8 @@
+
+Function,Function ID,Target Cybersecurity Status,Target Outcome,Priority
+Govern,GV,Established,Formal cybersecurity governance with approved policies, assigned responsibilities and regular management oversight,High
+Identify,ID,Established,Maintain an accurate asset inventory and structured cybersecurity risk management process,High
+Protect,PR,Established,Implement effective identity management access controls data protection and secure configurations,High
+Detect,DE,Established,Improve centralised security monitoring threat detection and security event analysis,High
+Respond,RS,Established,Maintain documented incident response procedures with clear responsibilities and escalation processes,High
+Recover,RC,Established,Implement tested backup recovery and business continuity arrangements,High
